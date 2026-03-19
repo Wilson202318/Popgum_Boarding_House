@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popgum Boarding House – Home</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
+</head>
+
+<body>
+
+    <!-- ==================== NAVBAR ==================== -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <div class="logo-icon">🏠</div>
+            <div><strong>Popgum</strong> <span>Boarding</span></div>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="login.html" id="navLogin" class="btn-nav">Login</a></li>
+            <li><a href="register.html" id="navRegister">Register</a></li>
+            <li><a href="dashboard.html" id="navDashboard" style="display:none">My Application</a></li>
+            <li><a href="#" id="navStudentLogout" style="display:none">Logout</a></li>
+            <li><a href="apply.html" id="navApply" style="display:none" class="btn-nav">Apply Now</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ==================== SLIDESHOW ==================== -->
+    <section class="slideshow-wrapper" id="slideshow">
+
+        <!-- Slide 1 -->
+        <div class="slide ph-1 active">
+            <div class="slide-bg-placeholder">
+                <span class="house-illustration">🏠</span>
+            </div>
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <span class="tag">Welcome to Popgum</span>
+                    <h1>Your Home <span>Away</span> From Home</h1>
+                    <p>Safe, affordable and comfortable student accommodation for young men and women pursuing their academic dreams.</p>
+                    <div class="hero-btns">
+                        <a href="apply.html" class="btn btn-accent btn-lg">Apply Now</a>
+                        <a href="#about" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff;">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide ph-2">
+            <div class="slide-bg-placeholder">
+                <span class="house-illustration">🛏️</span>
+            </div>
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <span class="tag">Comfortable Rooms</span>
+                    <h1>Clean &amp; Spacious <span>Rooms</span></h1>
+                    <p>Choose from single, double, triple and quad rooms — all furnished with quality beds, study desks and secure storage.</p>
+                    <div class="hero-btns">
+                        <a href="#rooms" class="btn btn-accent btn-lg">View Rooms</a>
+                        <a href="apply.html" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff;">Apply Today</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide ph-3">
+            <div class="slide-bg-placeholder">
+                <span class="house-illustration">🔒</span>
+            </div>
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <span class="tag">Safe &amp; Secure</span>
+                    <h1>24/7 Security &amp; <span>CCTV</span> Coverage</h1>
+                    <p>Your safety is our priority. We maintain round-the-clock security with access control and CCTV monitoring throughout the premises.</p>
+                    <div class="hero-btns">
+                        <a href="register.html" class="btn btn-accent btn-lg">Register Now</a>
+                        <a href="#contact" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff;">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="slide ph-4">
+            <div class="slide-bg-placeholder">
+                <span class="house-illustration">📚</span>
+            </div>
+            <div class="slide-overlay">
+                <div class="slide-content">
+                    <span class="tag">Study-Friendly</span>
+                    <h1>Built for <span>Student</span> Success</h1>
+                    <p>High-speed Wi-Fi, quiet study areas, communal kitchen and laundry facilities — everything you need to focus on your studies.</p>
+                    <div class="hero-btns">
+                        <a href="apply.html" class="btn btn-accent btn-lg">Apply Now</a>
+                        <a href="#about" class="btn btn-outline btn-lg" style="border-color:#fff;color:#fff;">Our Facilities</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <button class="slide-arrow prev" id="slidePrev" aria-label="Previous slide">&#9664;</button>
+        <button class="slide-arrow next" id="slideNext" aria-label="Next slide">&#9654;</button>
+
+        <div class="slide-dots" id="slideDots">
+            <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+            <button class="dot" data-index="1" aria-label="Slide 2"></button>
+            <button class="dot" data-index="2" aria-label="Slide 3"></button>
+            <button class="dot" data-index="3" aria-label="Slide 4"></button>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="about-section" id="about">
+        <div class="about-grid">
+            <div class="about-image-wrap">
+                <div class="about-image-placeholder">
+                    <span>🏠</span>
+                    <p style="font-size:1rem;margin-top:8px;color:rgba(255,255,255,0.5);">Popgum Boarding House</p>
+                </div>
+                <div class="about-badge">Est. 2010 · 14+ Years of Excellence</div>
+            </div>
+            <div class="about-text">
+                <span class="label">About Us</span>
+                <h2 id="houseNameHeading">Welcome to Popgum Boarding House</h2>
+                <p id="houseDesc">Loading house information…</p>
+
+                <ul class="info-list" id="houseInfoList">
+                    <!-- Populated by JS -->
+                </ul>
+
+                <a href="apply.html" class="btn btn-primary mt-2">Apply for Accommodation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FEATURES ==================== -->
+    <section class="features-section">
+        <div class="section-header">
+            <h2>Why Choose Popgum?</h2>
+            <p>We provide more than just a room — we provide a home.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feat-icon">📶</span>
+                <h3>Free Wi-Fi</h3>
+                <p>High-speed fibre internet available throughout the building, 24/7.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🔒</span>
+                <h3>24/7 Security</h3>
+                <p>Access-controlled entry, CCTV and on-site security personnel.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🍳</span>
+                <h3>Common Kitchen</h3>
+                <p>Fully equipped communal kitchen with fridge and cooking appliances.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">👗</span>
+                <h3>Laundry Facility</h3>
+                <p>On-site laundry room with washing machines and drying area.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">📖</span>
+                <h3>Study Rooms</h3>
+                <p>Quiet, dedicated study areas available around the clock.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🚌</span>
+                <h3>Transport Links</h3>
+                <p>Close to public transport routes and major academic institutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ROOMS ==================== -->
+    <section class="rooms-preview" id="rooms">
+        <div class="section-header">
+            <h2>Our Room Types</h2>
+            <p>Separate accommodation wings for male and female students.</p>
+        </div>
+        <div class="rooms-grid" id="homepageRoomsGrid">
+            <!-- Populated by JS -->
+            <p class="text-muted text-center" id="roomsLoading">Loading room information…</p>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <h2>Get in Touch</h2>
+            <p>We're here to answer any questions about accommodation.</p>
+        </div>
+        <div class="contact-grid" id="contactGrid">
+            <!-- Populated by JS -->
+        </div>
+    </section>
+
+    <!-- ==================== CTA ==================== -->
+    <section class="cta-section">
+        <h2>Ready to Join Our Community?</h2>
+        <p>Spaces are limited — secure your room today by completing your application.</p>
+        <a href="apply.html" class="btn btn-primary btn-lg">Start Your Application</a>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p id="footerText">© 2026 Popgum Boarding House. All rights reserved.</p>
+        <p class="mt-1"><a href="admin-login.html">Admin Portal</a> &nbsp;|&nbsp; <a href="login.html">Student Login</a></p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/home.js"></script>
+</body>
+
+</html>
